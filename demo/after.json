@@ -1,0 +1,36 @@
+{
+  "themes": {
+    "day": {
+      "canvas": "#ffffff",
+      "card": "#0e18400a",
+      "primary": "#1c2539",
+      "hint": "$secondary",
+      "secondary": "#424a59"
+    },
+    "night": {
+      "canvas": "#101521",
+      "card": "#d8e3ff0c",
+      "primary": "#f2f5ff",
+      "hint": "$secondary",
+      "secondary": "#b5bdd066"
+    }
+  },
+  "checks": [
+    {
+      "id": "checkout.amount",
+      "foreground": "primary",
+      "layers": [
+        "canvas",
+        "card"
+      ]
+    },
+    {
+      "id": "checkout.help",
+      "foreground": "hint",
+      "layers": [
+        "canvas",
+        "card"
+      ]
+    }
+  ]
+}
